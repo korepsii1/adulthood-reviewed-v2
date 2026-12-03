@@ -10,7 +10,7 @@ A one-sentence product review of being an adult. The entry:
 
 One sentence, one line, 16 words, 95 characters.
 
-Why this line: v1 ("This product guarantees surprise midnight emails, rent due dates, and panic attacks - five-star disappointment.") scored 34.5% and ranked 1,631st of 1,722 in round 1 — a three-item list of generic complaints with no single sharp observation. v2 does the opposite: one specific adult experience (office small talk), timed precisely ("thirty minutes about the weather, zero about the raise"), in pure store-review voice ("deserves a refund"). The joke is the contrast — the weather gets half an hour, the raise gets nothing — and "small talk" is named in the judge's own brief as an example of a precisely-named adult experience.
+Why this line: v1 ("This product guarantees surprise midnight emails, rent due dates, and panic attacks - five-star disappointment.") scored 34.5% and ranked 1,631st of 1,722 in round 1. It failed because it was a list, not a line: three generic complaints stacked together, and none of them sharp enough to make a reader wince. v2 takes the opposite bet — a single scene, timed to the minute. Office small talk is the one adult experience everyone has actually sat through, and the entry prices it: thirty minutes spent on the weather, zero spent on the raise. "Deserves a refund" keeps the whole thing inside a store-review frame, so the complaint lands as a buyer demanding their money back, not a diary entry. The joke is the arithmetic — half an hour for clouds, nothing for the paycheck — and the judge's own brief names small talk as exactly the kind of precisely-named adult moment it wants.
 
 ## Run it
 
